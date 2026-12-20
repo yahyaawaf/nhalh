@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="غلاف biology">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081426"/><stop offset=".55" stop-color="#173424"/><stop offset="1" stop-color="#255239"/></linearGradient>
+<radialGradient id="glow1" cx=".82" cy=".25" r=".55"><stop offset="0" stop-color="#9BE7A6" stop-opacity=".55"/><stop offset="1" stop-color="#9BE7A6" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".1" cy=".95" r=".6"><stop offset="0" stop-color="#3F8960" stop-opacity=".7"/><stop offset="1" stop-color="#3F8960" stop-opacity="0"/></radialGradient>
+<pattern id="pt" width="100" height="100" patternUnits="userSpaceOnUse" patternTransform="scale(1.25)"><circle cx="50" cy="50" r="34" fill="none" stroke="#9BE7A6" stroke-opacity=".22" stroke-width="3"/><circle cx="42" cy="46" r="10" fill="#9BE7A6" fill-opacity=".16"/><circle cx="70" cy="66" r="5" fill="#fff" fill-opacity=".1"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#081426" stop-opacity=".0"/><stop offset="1" stop-color="#081426" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#glow1)"/><rect width="1200" height="420" fill="url(#glow2)"/>
+<rect width="1200" height="420" fill="url(#pt)" opacity=".9"/>
+<g transform="translate(140 32) scale(5.6)" opacity=".2"><ellipse cx="32" cy="32" rx="25" ry="22" fill="#ffffff" opacity=".9"/><circle cx="29" cy="30" r="9.5" fill="#FFE08A"/><circle cx="29" cy="30" r="3.8" fill="#126B60" opacity=".6"/><ellipse cx="46" cy="40" rx="5" ry="3" fill="#3F8960" opacity=".75"/><circle cx="16" cy="38" r="3" fill="#3F8960" opacity=".75"/><circle cx="45" cy="21" r="2.6" fill="#3F8960" opacity=".75"/></g>
+<g transform="translate(150 54) scale(4.6)"><ellipse cx="32" cy="32" rx="25" ry="22" fill="#ffffff" opacity=".9"/><circle cx="29" cy="30" r="9.5" fill="#FFE08A"/><circle cx="29" cy="30" r="3.8" fill="#126B60" opacity=".6"/><ellipse cx="46" cy="40" rx="5" ry="3" fill="#3F8960" opacity=".75"/><circle cx="16" cy="38" r="3" fill="#3F8960" opacity=".75"/><circle cx="45" cy="21" r="2.6" fill="#3F8960" opacity=".75"/></g>
+<rect x="60" y="60" width="150" height="150" rx="40" fill="#fff" opacity=".06" transform="rotate(14 135 135)"/>
+<circle cx="1040" cy="330" r="86" fill="#fff" opacity=".05"/><circle cx="1010" cy="70" r="26" fill="#9BE7A6" opacity=".18"/>
+<rect width="1200" height="420" fill="url(#fade)"/>
+</svg>

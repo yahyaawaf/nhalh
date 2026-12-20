@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130" width="120" height="130" role="img" aria-label="islamic">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72b09e"/><stop offset=".55" stop-color="#1D8064"/><stop offset="1" stop-color="#114f3e"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f4637"/><stop offset="1" stop-color="#08261e"/></linearGradient>
+<radialGradient id="hl" cx=".3" cy=".18" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="3.2" flood-color="#000" flood-opacity=".38"/></filter>
+</defs>
+<ellipse cx="60" cy="118" rx="38" ry="7" fill="#000" opacity=".28"/>
+<rect x="10" y="20" width="100" height="96" rx="28" fill="url(#side)"/>
+<rect x="10" y="10" width="100" height="98" rx="28" fill="url(#g)"/>
+<rect x="10" y="10" width="100" height="98" rx="28" fill="url(#hl)"/>
+<rect x="11.5" y="11.5" width="97" height="95" rx="26.5" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.6"/>
+<g transform="translate(24 20) scale(1.1)" filter="url(#sh)"><path d="M42 10a22 22 0 100 40A17 17 0 0142 10z" fill="#ffffff"/><path d="M47 24l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z" fill="#FFE08A"/></g>
+<ellipse cx="38" cy="22" rx="20" ry="6" fill="#fff" opacity=".28" transform="rotate(-18 38 22)"/>
+</svg>

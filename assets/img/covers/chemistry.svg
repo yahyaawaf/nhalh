@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="غلاف chemistry">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081426"/><stop offset=".55" stop-color="#0c2f2c"/><stop offset="1" stop-color="#144b46"/></linearGradient>
+<radialGradient id="glow1" cx=".82" cy=".25" r=".55"><stop offset="0" stop-color="#7ED6C8" stop-opacity=".55"/><stop offset="1" stop-color="#7ED6C8" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".1" cy=".95" r=".6"><stop offset="0" stop-color="#227D75" stop-opacity=".7"/><stop offset="1" stop-color="#227D75" stop-opacity="0"/></radialGradient>
+<pattern id="pt" width="100" height="100" patternUnits="userSpaceOnUse" patternTransform="scale(1.25)"><path d="M20 70l28-30 30 22" stroke="#7ED6C8" stroke-opacity=".28" stroke-width="3" fill="none"/><circle cx="20" cy="70" r="8" fill="#7ED6C8" fill-opacity=".2"/><circle cx="48" cy="40" r="10" fill="#fff" fill-opacity=".1"/><circle cx="78" cy="62" r="7" fill="#7ED6C8" fill-opacity=".22"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#081426" stop-opacity=".0"/><stop offset="1" stop-color="#081426" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#glow1)"/><rect width="1200" height="420" fill="url(#glow2)"/>
+<rect width="1200" height="420" fill="url(#pt)" opacity=".9"/>
+<g transform="translate(140 32) scale(5.6)" opacity=".2"><path d="M32 14L16 40h32z" stroke="#ffffff" stroke-width="3" fill="none" opacity=".7"/><circle cx="32" cy="14" r="8" fill="#ffffff"/><circle cx="16" cy="42" r="9" fill="#FFE08A"/><circle cx="48" cy="42" r="7" fill="#ffffff"/><circle cx="32" cy="14" r="3" fill="#126B60" opacity=".5"/></g>
+<g transform="translate(150 54) scale(4.6)"><path d="M32 14L16 40h32z" stroke="#ffffff" stroke-width="3" fill="none" opacity=".7"/><circle cx="32" cy="14" r="8" fill="#ffffff"/><circle cx="16" cy="42" r="9" fill="#FFE08A"/><circle cx="48" cy="42" r="7" fill="#ffffff"/><circle cx="32" cy="14" r="3" fill="#126B60" opacity=".5"/></g>
+<rect x="60" y="60" width="150" height="150" rx="40" fill="#fff" opacity=".06" transform="rotate(14 135 135)"/>
+<circle cx="1040" cy="330" r="86" fill="#fff" opacity=".05"/><circle cx="1010" cy="70" r="26" fill="#7ED6C8" opacity=".18"/>
+<rect width="1200" height="420" fill="url(#fade)"/>
+</svg>

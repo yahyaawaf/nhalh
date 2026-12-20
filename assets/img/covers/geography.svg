@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="غلاف geography">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081426"/><stop offset=".55" stop-color="#0d2f37"/><stop offset="1" stop-color="#154a58"/></linearGradient>
+<radialGradient id="glow1" cx=".82" cy=".25" r=".55"><stop offset="0" stop-color="#7EC8E3" stop-opacity=".55"/><stop offset="1" stop-color="#7EC8E3" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".1" cy=".95" r=".6"><stop offset="0" stop-color="#247C93" stop-opacity=".7"/><stop offset="1" stop-color="#247C93" stop-opacity="0"/></radialGradient>
+<pattern id="pt" width="100" height="100" patternUnits="userSpaceOnUse" patternTransform="scale(1.25)"><circle cx="50" cy="50" r="32" fill="none" stroke="#7EC8E3" stroke-opacity=".26" stroke-width="2.4"/><ellipse cx="50" cy="50" rx="13" ry="32" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2"/><path d="M18 50h64" stroke="#fff" stroke-opacity=".14" stroke-width="2"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#081426" stop-opacity=".0"/><stop offset="1" stop-color="#081426" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#glow1)"/><rect width="1200" height="420" fill="url(#glow2)"/>
+<rect width="1200" height="420" fill="url(#pt)" opacity=".9"/>
+<g transform="translate(140 32) scale(5.6)" opacity=".2"><circle cx="32" cy="32" r="23" fill="#ffffff"/><ellipse cx="32" cy="32" rx="10" ry="23" stroke="#1F8FB5" stroke-width="2.4" fill="none"/><path d="M9 32h46M13 20h38M13 44h38" stroke="#1F8FB5" stroke-width="2.4" fill="none"/><path d="M44 8l5 10-10-3z" fill="#FFE08A"/></g>
+<g transform="translate(150 54) scale(4.6)"><circle cx="32" cy="32" r="23" fill="#ffffff"/><ellipse cx="32" cy="32" rx="10" ry="23" stroke="#1F8FB5" stroke-width="2.4" fill="none"/><path d="M9 32h46M13 20h38M13 44h38" stroke="#1F8FB5" stroke-width="2.4" fill="none"/><path d="M44 8l5 10-10-3z" fill="#FFE08A"/></g>
+<rect x="60" y="60" width="150" height="150" rx="40" fill="#fff" opacity=".06" transform="rotate(14 135 135)"/>
+<circle cx="1040" cy="330" r="86" fill="#fff" opacity=".05"/><circle cx="1010" cy="70" r="26" fill="#7EC8E3" opacity=".18"/>
+<rect width="1200" height="420" fill="url(#fade)"/>
+</svg>

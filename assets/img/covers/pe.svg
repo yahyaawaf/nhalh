@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="غلاف pe">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081426"/><stop offset=".55" stop-color="#23351c"/><stop offset="1" stop-color="#37542c"/></linearGradient>
+<radialGradient id="glow1" cx=".82" cy=".25" r=".55"><stop offset="0" stop-color="#FFB54D" stop-opacity=".55"/><stop offset="1" stop-color="#FFB54D" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".1" cy=".95" r=".6"><stop offset="0" stop-color="#5D8C4A" stop-opacity=".7"/><stop offset="1" stop-color="#5D8C4A" stop-opacity="0"/></radialGradient>
+<pattern id="pt" width="100" height="100" patternUnits="userSpaceOnUse" patternTransform="scale(1.25)"><path d="M0 78c30-16 60-16 100 0M0 90c30-16 60-16 100 0" stroke="#FFB54D" stroke-opacity=".28" stroke-width="3" fill="none"/><circle cx="76" cy="30" r="10" fill="#fff" fill-opacity=".09"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#081426" stop-opacity=".0"/><stop offset="1" stop-color="#081426" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#glow1)"/><rect width="1200" height="420" fill="url(#glow2)"/>
+<rect width="1200" height="420" fill="url(#pt)" opacity=".9"/>
+<g transform="translate(140 32) scale(5.6)" opacity=".2"><circle cx="38" cy="12" r="6" fill="#FFE08A"/><path d="M34 22l-10 8 4 8-9 12M34 22l10 6 8-2M34 22l-2 12 9 7 2 12M28 38l8 3" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(150 54) scale(4.6)"><circle cx="38" cy="12" r="6" fill="#FFE08A"/><path d="M34 22l-10 8 4 8-9 12M34 22l10 6 8-2M34 22l-2 12 9 7 2 12M28 38l8 3" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<rect x="60" y="60" width="150" height="150" rx="40" fill="#fff" opacity=".06" transform="rotate(14 135 135)"/>
+<circle cx="1040" cy="330" r="86" fill="#fff" opacity=".05"/><circle cx="1010" cy="70" r="26" fill="#FFB54D" opacity=".18"/>
+<rect width="1200" height="420" fill="url(#fade)"/>
+</svg>
